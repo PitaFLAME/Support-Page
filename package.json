@@ -14,6 +14,7 @@
     "framer-motion": "^11.13.1",
     "lucide-react": "0.438.0",
     "next": "14.2.5",
+    "nodemailer": "^10.2.1",
     "react": "^18",
     "react-dom": "^18",
     "tailwind-merge": "2.5.2",
@@ -21,6 +22,7 @@
   },
   "devDependencies": {
     "@types/node": "^20",
+    "@types/nodemailer": "^8.0.2",
     "@types/react": "^18",
     "@types/react-dom": "^18",
     "@xpd/tailwind-3dtransforms": "^1.0.3",
