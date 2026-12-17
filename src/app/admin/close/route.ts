@@ -9,7 +9,7 @@ export async function POST(req: NextRequest) {
 
   const { error } = await db()
     .from("tickets")
-    .update({ status: "closed" })
+    .update({ status: "survey" })
     .eq("case_number", caseNumber);
 
   if (error) console.error(`Could not close ${caseNumber}:`, error);
