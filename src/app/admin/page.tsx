@@ -19,7 +19,7 @@ export default async function AdminPage({ searchParams }: { searchParams: { noti
   if (!isLoggedIn()) {
     return (
       <Shell>
-        <form action="/admin/login" method="post" className="mx-auto max-w-sm flex flex-col gap-4">
+        <form action="/admin/login" method="post" className="mx-auto max-w-sm flex flex-col gap-4 text-white">
           <label htmlFor="password">Admin password</label>
           <input id="password" name="password" type="password" required className={field} />
           <button className={button}>Log in</button>
@@ -37,7 +37,7 @@ export default async function AdminPage({ searchParams }: { searchParams: { noti
 
   return (
     <Shell>
-      <div className="mx-auto max-w-3xl flex flex-col gap-4">
+      <div className="mx-auto max-w-3xl flex flex-col gap-4 text-white">
         <h1 className="text-3xl font-light">Open tickets</h1>
         {notice && <p role="status">{notice}</p>}
         {error && <p className="text-red-400">Couldn&apos;t load tickets: {error.message}</p>}

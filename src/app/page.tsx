@@ -49,7 +49,7 @@ export default function Page() {
 
         <StarAnimation />
 
-        <MaxWidthWrapper className='relative flex flex-col justify-start items-center h-full min-h-screen bg-slate-800/85 rounded-t-2xl border-t-[2vh] border-slate-300'>
+        <MaxWidthWrapper className='relative flex flex-col justify-start items-center h-full min-h-screen bg-slate-800/85 rounded-t-2xl border-t-[2vh] border-slate-300 text-white'>
           <div className='w-full h-full overflow-y-auto pb-6'>
             <h1 className='font-light text-3xl md:text-5xl mt-[2vh] mb-[1.5vh]'>Submit a Support Ticket</h1>
             <div className='w-full h-[0.5px] bg-slate-300 mb-[1.5vh]' />
