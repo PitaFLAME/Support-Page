@@ -101,7 +101,7 @@ export default function Page() {
 
                 <div className="flex flex-col gap-2">
                   <label htmlFor="description">Description</label>
-                  <textarea id="description" name="description" required maxLength={4000}
+                  <textarea id="description" name="description" required maxLength={2000}
                             className={`${inputClass} h-40 resize-none`}
                             placeholder="What's happening? What have you tried? Any error messages?" />
                 </div>
