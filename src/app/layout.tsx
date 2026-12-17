@@ -37,8 +37,8 @@ const goudy_init = Goudy_Bookletter_1911({
 
 
 export const metadata: Metadata = {
-  title: "Pita - Portfolio",
-  description: "Pita Sherwood's Portfolio",
+  title: "Support - Pita.blue",
+  description: "Submit a support ticket",
 };
 
 export default function RootLayout({
